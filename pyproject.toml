@@ -1,0 +1,11 @@
+[project]
+name = "lab-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.2",
+    "langchain>=0.3.27",
+    "langchain-ibm>=0.3.16",
+]
